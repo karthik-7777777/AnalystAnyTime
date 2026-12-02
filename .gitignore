@@ -1,0 +1,72 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python environment/config
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# FastAPI / Application data
+# ==============================
+app/data/uploads/
+app/data/sessions/
+app/data/temp/
+*.duckdb
+*.db
+
+# Logs
+*.log
+
+# ==============================
+# Frontend - Node.js
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.output/
+frontend/.tanstack/
+frontend/.vite/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating system
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Other
+# ==============================
+*.bak
+*.tmp
