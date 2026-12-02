@@ -55,7 +55,6 @@ Upload a dataset, ask questions in plain English, receive data-driven answers, v
 | Data Processing | Pandas, NumPy |
 | Query Execution | DuckDB |
 | AI / LLM | LangChain, Groq |
-| Workflow Orchestration | LangGraph |
 | Visualization | Python chart-rendering tools |
 | Development Tools | VS Code, Git, GitHub |
 
